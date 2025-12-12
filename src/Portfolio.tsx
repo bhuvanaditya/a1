@@ -4,7 +4,9 @@
 // Tailwind v4: index.css must contain @import "tailwindcss";
 // vite.config.ts must include tailwindcss() plugin
 
-import { useState, useEffect, ChangeEvent } from "react";
+import { useState, useEffect } from "react";
+import type { ChangeEvent } from "react";
+
 import {
   Mail,
   Phone,
